@@ -24,7 +24,7 @@ export function shortestPathDijkstra(s, t, G, w) {
     const visitedSet = new Set();
 
     // Let PQ be an empty priority queue.
-    const PQ = new PriorityQueue(G.numberOfEdges());
+    const PQ = new PriorityQueue(G.numberOfNodes());
 
     // Insert s into PQ with priority 0.
     PQ.enqueue(s, 0);
